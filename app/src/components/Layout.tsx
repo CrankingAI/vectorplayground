@@ -19,6 +19,7 @@ import CheckCircleIcon from '@mui/icons-material/CheckCircle';
 import ErrorIcon from '@mui/icons-material/Error';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import { useHealthStatus } from '../hooks/useHealthStatus';
+import { DevpLabsBadge } from './DevpLabsBadge';
 
 const navItems = [
   { label: 'Playground', path: '/', icon: <ScienceIcon /> },
@@ -100,7 +101,7 @@ export default function Layout() {
 
       <Box component="footer"
         sx={{ py: 2, borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
-        <Stack direction="row" justifyContent="center" alignItems="center" spacing={1.5}>
+        <Stack direction="row" justifyContent="center" alignItems="center" spacing={1.5} useFlexGap flexWrap="wrap">
           <Link href="https://crankingai.com" target="_blank" rel="noopener">
             <Box
               component="img"
@@ -126,6 +127,7 @@ export default function Layout() {
             <GitHubIcon fontSize="small" />
             <Typography variant="body2">Source</Typography>
           </Link>
+          <DevpLabsBadge />
         </Stack>
       </Box>
     </Box>
