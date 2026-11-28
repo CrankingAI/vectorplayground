@@ -127,6 +127,14 @@ export default function Layout() {
             <GitHubIcon fontSize="small" />
             <Typography variant="body2">Source</Typography>
           </Link>
+          <Link
+            href="https://devpartners.com/labs-terms.html"
+            target="_blank"
+            rel="noopener"
+            sx={{ color: 'text.secondary' }}
+          >
+            <Typography variant="body2">Terms</Typography>
+          </Link>
           <DevpLabsBadge />
         </Stack>
       </Box>
