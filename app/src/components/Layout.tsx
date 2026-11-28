@@ -19,7 +19,7 @@ import CheckCircleIcon from '@mui/icons-material/CheckCircle';
 import ErrorIcon from '@mui/icons-material/Error';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import { useHealthStatus } from '../hooks/useHealthStatus';
-import { DevpLabsBadge } from './DevpLabsBadge';
+import { DevpLabsLine } from './DevpLabsLine';
 
 const navItems = [
   { label: 'Playground', path: '/', icon: <ScienceIcon /> },
@@ -100,7 +100,25 @@ export default function Layout() {
       </Container>
 
       <Box component="footer"
-        sx={{ py: 2, borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
+        sx={{
+          py: 2,
+          borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+          // The Labs line (agent-kit docs/labs-badge.md): one centred row that
+          // wraps, the badge centred against the words, which take the
+          // footer's muted body2 style. The badge itself gets no CSS.
+          '& .devp-labs-line': {
+            display: 'flex',
+            flexWrap: 'wrap',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: '0.5rem',
+            m: 0,
+            mt: 1.5,
+            typography: 'body2',
+            color: 'text.secondary',
+          },
+          '& .devp-labs-line > a:not(.devp-labs-badge)': { color: 'text.secondary' },
+        }}>
         <Stack direction="row" justifyContent="center" alignItems="center" spacing={1.5} useFlexGap flexWrap="wrap">
           <Link href="https://crankingai.com" target="_blank" rel="noopener">
             <Box
@@ -127,19 +145,8 @@ export default function Layout() {
             <GitHubIcon fontSize="small" />
             <Typography variant="body2">Source</Typography>
           </Link>
-          <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-            © 2026 Development Partners Software LLC
-          </Typography>
-          <Link
-            href="https://devpartners.com/labs-terms.html"
-            target="_blank"
-            rel="noopener"
-            sx={{ color: 'text.secondary' }}
-          >
-            <Typography variant="body2">Terms</Typography>
-          </Link>
-          <DevpLabsBadge />
         </Stack>
+        <DevpLabsLine />
       </Box>
     </Box>
   );
