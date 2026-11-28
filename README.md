@@ -83,4 +83,4 @@ cd api && func start     # API on :7071
 
 ## License
 
-MIT - [Cranking AI](https://crankingai.com)
+MIT - [Development Partners Software LLC](https://devpartners.com)

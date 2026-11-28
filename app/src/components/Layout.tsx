@@ -127,6 +127,9 @@ export default function Layout() {
             <GitHubIcon fontSize="small" />
             <Typography variant="body2">Source</Typography>
           </Link>
+          <Typography variant="body2" sx={{ color: 'text.secondary' }}>
+            © 2026 Development Partners Software LLC
+          </Typography>
           <Link
             href="https://devpartners.com/labs-terms.html"
             target="_blank"
