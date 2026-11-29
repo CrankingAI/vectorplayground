@@ -120,14 +120,6 @@ export default function Layout() {
           '& .devp-labs-line > a:not(.devp-labs-badge)': { color: 'text.secondary' },
         }}>
         <Stack direction="row" justifyContent="center" alignItems="center" spacing={1.5} useFlexGap flexWrap="wrap">
-          <Link href="https://devpartners.com/labs" target="_blank" rel="noopener" aria-label="DevPartners Labs">
-            <Box
-              component="img"
-              src="/crankingai-logo.svg"
-              alt=""
-              sx={{ height: 28, verticalAlign: 'middle' }}
-            />
-          </Link>
           <Link
             component="button"
             type="button"
